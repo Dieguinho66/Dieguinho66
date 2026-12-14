@@ -1,10 +1,10 @@
 
 <p align="center">
-  <b>Software Development &nbsp; • &nbsp; Data Analytics &nbsp; • &nbsp; Business Intelligence</b>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=2000&color=26B9B0&center=true&vCenter=true&width=650&lines=Front-end+Development;E-commerce+%26+Web+Systems;Data+Analytics+%26+Business+Intelligence;Industrial+Intelligence" alt="Professional Areas">
 </p>
 
 <p align="center">
-  São Paulo, Brasil &nbsp; | &nbsp; FIAP &nbsp; | &nbsp; Ypê
+  São Paulo, Brazil &nbsp; • &nbsp; FIAP &nbsp; • &nbsp; Ypê
 </p>
 
 <p align="center">
@@ -23,140 +23,404 @@
 </p>
 
 <p align="center">
-  <a href="#about-me">About Me</a> &nbsp; • &nbsp;
-  <a href="#technical-skills">Skills</a> &nbsp; • &nbsp;
-  <a href="#professional-experience">Experience</a> &nbsp; • &nbsp;
-  <a href="#projects">Projects</a> &nbsp; • &nbsp;
-  <a href="#education">Education</a> &nbsp; • &nbsp;
-  <a href="#certificates">Certificates</a>
+  <a href="#about-me">About Me</a> •
+  <a href="#technical-skills">Skills</a> •
+  <a href="#professional-experience">Experience</a> •
+  <a href="#projects">Projects</a> •
+  <a href="#education">Education</a> •
+  <a href="#certificates">Certificates</a> •
+  <a href="#contact">Contact</a>
 </p>
 
 ---
 
 ## About Me
 
-Graduado em **Análise e Desenvolvimento de Sistemas pela FIAP**, com formação técnica em Informática e experiência profissional em desenvolvimento web, sistemas de e-commerce e análise de dados.
+Graduado em **Análise e Desenvolvimento de Sistemas pela FIAP**,
+com formação técnica em Informática e experiência profissional
+em desenvolvimento Front-end, sistemas web e e-commerce.
 
-Iniciei minha trajetória profissional em 2023 na **Betalabs**, desenvolvendo e mantendo aplicações web e lojas virtuais em produção, trabalhando com interfaces responsivas, sistemas dinâmicos, levantamento de requisitos e atendimento técnico.
+Iniciei minha trajetória profissional em 2023 na **Betalabs**,
+atuando na personalização de lojas virtuais, desenvolvimento de
+interfaces responsivas, configuração de conteúdos dinâmicos,
+manutenção de sistemas em produção e atendimento técnico.
 
-Atualmente integro o programa **Inova Talentos na Ypê**, em um projeto voltado à inteligência artificial aplicada à indústria, com atuação na análise de dados de manufatura, desenvolvimento de indicadores e construção de dashboards para apoio à tomada de decisões.
+Atualmente, integro o programa **Inova Talentos na Ypê**,
+na área de Inteligência Industrial da Manufatura, trabalhando
+com análise de dados operacionais e desenvolvimento de dashboards
+para apoiar analistas e gestores.
 
-Minha experiência reúne desenvolvimento de software, análise de processos de negócio e visualização de dados.
+Minha trajetória reúne desenvolvimento de software, bancos de dados,
+entendimento de regras de negócio e visualização de informações,
+com interesse na aplicação de inteligência artificial à indústria.
 
 ---
 
 ## Technical Skills
 
-#### Data Analytics & Business Intelligence
+### Front-end & Web Development
 
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,jquery,php&theme=dark" alt="Front-end Technologies">
+
+<br>
+
+![Blade](https://img.shields.io/badge/Blade_Templates-FF2D20?style=flat-square)
+![Responsive](https://img.shields.io/badge/Responsive_Design-0891B2?style=flat-square)
+![SEO](https://img.shields.io/badge/SEO-15803D?style=flat-square)
+![Ecommerce](https://img.shields.io/badge/E--commerce-7C3AED?style=flat-square)
+
+<details>
+<summary><strong>Desenvolvimento de interfaces e sistemas web</strong></summary>
+
+<br>
+
+**HTML & CSS**
+
+- HTML5 e estruturação semântica.
+- CSS3, Flexbox e CSS Grid.
+- Media Queries e desenvolvimento responsivo.
+- Bootstrap.
+- Transições, transformações e animações CSS.
+- Fundamentos de acessibilidade.
+- Inspeção e correção de interfaces com DevTools.
+- Fundamentos de SEO.
+
+**JavaScript & jQuery**
+
+- Manipulação do DOM.
+- Eventos e interações com elementos da página.
+- Estruturas condicionais e de repetição.
+- Arrays e objetos.
+- Implementação de comportamentos dinâmicos.
+- Interpretação e adaptação de códigos gerados com IA.
+
+**PHP & Blade**
+
+- Personalização de templates Blade.
+- Estruturas condicionais e de repetição.
+- Utilização de diretivas como @if, @foreach e @include.
+- Organização de templates com @extends e @section.
+- Exibição dinâmica de informações.
+- Implementação de regras simples de negócio na interface.
+
+**E-commerce & Backoffice**
+
+- Personalização de lojas virtuais.
+- Configuração de Data Providers.
+- Entidades e campos personalizados.
+- Formulários e conteúdos administráveis.
+- Filtros dinâmicos de produtos.
+- Banners administráveis.
+- Clubes de assinatura e planos recorrentes.
+- Área do assinante.
+- Personalização de carrinho e checkout.
+
+</details>
+
+### Data Analytics & Business Intelligence
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power_Query-008272?style=for-the-badge)
+![DAX](https://img.shields.io/badge/DAX-217346?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-0078D4?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
-![DAX](https://img.shields.io/badge/DAX-217346?style=for-the-badge)
-![Power Query](https://img.shields.io/badge/Power_Query-008272?style=for-the-badge)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
 
 <details>
-<summary><strong>Competências em análise e tratamento de dados</strong></summary>
+<summary><strong>Análise, preparação e visualização de dados</strong></summary>
 
 <br>
 
-- Desenvolvimento de dashboards e indicadores de desempenho.
-- Tratamento e transformação de dados com Power Query.
-- Criação de medidas e cálculos utilizando DAX.
-- Consultas SQL em bancos de dados relacionais.
-- Fundamentos de modelagem de dados.
-- Processos de extração, transformação e carregamento de dados (ETL).
-- Comparação entre indicadores planejados e realizados.
-- Identificação de divergências em dados operacionais.
-- Análise de informações provenientes de sistemas industriais MES e ERP.
+**Power BI**
+
+- Desenvolvimento de dashboards.
+- Construção de gráficos e indicadores.
+- Criação de relacionamentos entre tabelas.
+- Desenvolvimento assistido de medidas DAX.
+- Comparação entre informações planejadas e realizadas.
+- Identificação de divergências operacionais.
+- Atualização e validação de informações.
+
+**Power Query**
+
+- Preparação de tabelas.
+- Remoção de registros duplicados.
+- Criação de colunas personalizadas.
+- Transformação de datas e horários.
+- Redução do carregamento de informações desnecessárias.
+
+**Python — Experiência acadêmica e pessoal**
+
+- Lógica de programação.
+- Funções, listas e estruturas de repetição.
+- Manipulação de arquivos CSV e Excel.
+- Tratamento de dados.
+- Automação de tarefas.
+- Consumo de APIs.
+- Integração com bancos de dados.
+- Conhecimentos iniciais em Pandas e Machine Learning.
+- Jupyter Notebook e Google Colab.
 
 </details>
 
-#### Front-end & Web Development
+### Databases & Data Modeling
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Blade](https://img.shields.io/badge/Blade-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-
-<details>
-<summary><strong>Competências em desenvolvimento web</strong></summary>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase&theme=dark" alt="Databases">
 
 <br>
 
-- Desenvolvimento de interfaces responsivas.
-- Criação e manutenção de aplicações web em produção.
-- Manipulação do DOM com JavaScript e jQuery.
-- Construção de páginas dinâmicas utilizando Blade e PHP.
-- Integração entre interfaces e sistemas administrativos.
-- Criação de formulários e campos personalizados.
-- Desenvolvimento de vitrines, páginas de produtos e checkout.
-- Debugging e manutenção de código.
-- Testes funcionais, visuais e de responsividade.
-- Versionamento de código com Git.
-
-</details>
-
-#### Databases & Academic Technologies
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![CSharp](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
+![PLSQL](https://img.shields.io/badge/PL%2FSQL-C74634?style=for-the-badge)
 
 <details>
-<summary><strong>Conhecimentos desenvolvidos em projetos acadêmicos</strong></summary>
+<summary><strong>Bancos de dados relacionais e não relacionais</strong></summary>
 
 <br>
 
-- Modelagem de bancos de dados relacionais e não relacionais.
-- Consultas, filtros, agrupamentos e relacionamentos SQL.
-- Desenvolvimento de procedimentos em PL/SQL.
-- Armazenamento de documentos utilizando MongoDB.
-- Desenvolvimento de aplicações móveis com React Native.
-- Construção de aplicações utilizando Node.js e SQLite.
-- Fundamentos de programação orientada a objetos.
-- Fundamentos de desenvolvimento com Java e C#.
-- Integração entre aplicações e bancos de dados.
+Conhecimentos desenvolvidos principalmente durante a graduação
+em Análise e Desenvolvimento de Sistemas.
+
+**Bancos de dados**
+
+- Oracle Database.
+- MySQL.
+- MongoDB.
+- Conhecimentos introdutórios em SQL Server, SQLite e Firebase.
+
+**SQL & PL/SQL**
+
+- Consultas e filtros de informações.
+- Operações de inserção, atualização e exclusão.
+- Relacionamentos entre tabelas.
+- Funções de agregação.
+- Subconsultas.
+- Views.
+- Stored Procedures.
+- Functions e Triggers.
+- Fundamentos de CTEs e índices.
+
+**Modelagem de dados**
+
+- Modelagem conceitual, lógica e física.
+- Identificação de chaves primárias e estrangeiras.
+- Relacionamentos 1:1, 1:N e N:N.
+- Fundamentos de normalização.
+- Diagramas de entidade e relacionamento.
+- Noções de modelagem dimensional, tabelas fato e dimensão.
+
+**Ferramentas**
+
+- Oracle SQL Developer.
+- Oracle Data Modeler.
+- MongoDB Compass.
 
 </details>
 
-#### Tools & Platforms
+### Programming & Academic Technologies
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-![Zendesk](https://img.shields.io/badge/Zendesk-03363D?style=for-the-badge&logo=zendesk&logoColor=white)
+<img src="https://skillicons.dev/icons?i=ts,react,nodejs,java,spring,c,cpp,cs,dotnet&theme=dark" alt="Academic Technologies">
 
 <details>
-<summary><strong>Ferramentas de desenvolvimento, gestão e colaboração</strong></summary>
+<summary><strong>Tecnologias utilizadas durante a formação acadêmica</strong></summary>
 
 <br>
 
-| Categoria | Ferramentas e conhecimentos |
+| Área | Tecnologias |
 |---|---|
-| Desenvolvimento | VS Code, Sublime Text, Git e GitHub |
-| Dados | Power BI, Oracle SQL Developer, Jupyter e Google Colab |
-| Design | Figma, Photoshop, Canva e Lucidchart |
-| Colaboração | Slack, Microsoft Teams e Trello |
-| Atendimento | Zendesk e levantamento de requisitos |
-| Infraestrutura web | Hostinger, Heroku, DNS, domínios e deploy |
-| Engenharia de software | Scrum, UML, DDD, QA e testes |
-| IA assistiva | ChatGPT, Claude, Gemini e GitHub Copilot |
+| Desenvolvimento Web | React.js, TypeScript e Node.js |
+| Desenvolvimento Mobile | React Native |
+| Programação | Python, Java, C, C++ e C# |
+| Frameworks | Spring Boot e .NET |
+| Integrações | Fundamentos de APIs REST e JSON |
+| Métodos HTTP | GET, POST, PUT, PATCH e DELETE |
+| Computação física | Arduino |
+| Desenvolvimento de jogos | Unity 2D, Unity 3D e Construct |
+
+A experiência com essas tecnologias inclui disciplinas,
+exercícios e projetos acadêmicos, com diferentes níveis
+de familiaridade e prática.
+
+</details>
+
+### Artificial Intelligence
+
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-181717?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Microsoft Copilot](https://img.shields.io/badge/Microsoft_Copilot-0078D4?style=for-the-badge)
+
+<details>
+<summary><strong>Ferramentas, aplicações e fundamentos de IA</strong></summary>
+
+<br>
+
+**Ferramentas utilizadas**
+
+- ChatGPT.
+- Claude.
+- Google Gemini.
+- GitHub Copilot.
+- Microsoft Copilot.
+- Replit.
+- Lovable.
+- Contato inicial com Base44 e n8n.
+
+**Aplicações práticas**
+
+- Desenvolvimento assistido por inteligência artificial.
+- Apoio à identificação e correção de erros.
+- Geração e interpretação de código.
+- Apoio à construção de medidas e consultas.
+- Organização de informações e documentação.
+- Prototipação de soluções digitais.
+
+**Conhecimentos conceituais e acadêmicos**
+
+- Inteligência Artificial Generativa.
+- Large Language Models (LLMs).
+- Retrieval-Augmented Generation (RAG).
+- Model Context Protocol (MCP).
+- Agentes de inteligência artificial.
+- Machine Learning.
+- Deep Learning.
+- Visão computacional.
+
+</details>
+
+### Development Tools & Cloud
+
+<img src="https://skillicons.dev/icons?i=vscode,visualstudio,sublime,idea,eclipse,pycharm,git,github,windows&theme=dark" alt="Development Tools">
+
+<details>
+<summary><strong>Ambientes de desenvolvimento e infraestrutura</strong></summary>
+
+<br>
+
+**Ambientes de desenvolvimento**
+
+- Visual Studio Code.
+- Visual Studio.
+- Sublime Text.
+- IntelliJ IDEA.
+- Eclipse.
+- PyCharm.
+- Jupyter Notebook.
+- Google Colab.
+- Windows.
+
+**Versionamento — Conhecimentos básicos**
+
+- Git e GitHub.
+- GitHub Desktop.
+- Git Bash.
+- Commits e publicação de alterações.
+
+**Infraestrutura e Cloud — Contato introdutório**
+
+- PowerShell.
+- Docker.
+- Máquinas virtuais.
+- VirtualBox.
+- Amazon Web Services (AWS).
+- Microsoft Azure.
+- Google Cloud.
+- IBM Cloud.
+- Hostinger.
+- Hospedagem e publicação de aplicações.
+
+</details>
+
+### Design & Digital Content
+
+<img src="https://skillicons.dev/icons?i=figma,ps,ai&theme=dark" alt="Design Tools">
+
+<br>
+
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square)
+![Spline](https://img.shields.io/badge/Spline_3D-8B5CF6?style=flat-square)
+![Filmora](https://img.shields.io/badge/Filmora-00BFA5?style=flat-square)
+![CapCut](https://img.shields.io/badge/CapCut-181717?style=flat-square)
+
+<details>
+<summary><strong>Design, interfaces e produção de conteúdo</strong></summary>
+
+<br>
+
+- Figma.
+- Adobe Photoshop.
+- Adobe Illustrator.
+- Canva.
+- Spline 3D.
+- Filmora.
+- CapCut.
+- Criação de layouts e interfaces.
+- Fundamentos de UI e UX Design.
+- Criação de banners e logotipos.
+- Edição e tratamento de imagens.
+- Edição de vídeos.
+- Desenvolvimento de materiais gráficos.
+
+</details>
+
+### Collaboration & Productivity
+
+![Zendesk](https://img.shields.io/badge/Zendesk-03363D?style=for-the-badge&logo=zendesk&logoColor=white)
+![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge)
+![Trello](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-181717?style=for-the-badge&logo=notion&logoColor=white)
+![Teams](https://img.shields.io/badge/Teams-6264A7?style=for-the-badge)
+![Office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge)
+
+<details>
+<summary><strong>Ferramentas de organização e colaboração</strong></summary>
+
+<br>
+
+- Zendesk.
+- Slack.
+- Trello.
+- Notion.
+- Microsoft Teams.
+- Microsoft Word.
+- Microsoft PowerPoint.
+- Microsoft Excel.
+- Microsoft Outlook.
+- Microsoft OneDrive.
+- Google Drive.
+- Google Forms.
+
+</details>
+
+### Software Engineering & Quality Assurance
+
+![Scrum](https://img.shields.io/badge/Scrum-009FDA?style=flat-square)
+![UML](https://img.shields.io/badge/UML-7C3AED?style=flat-square)
+![DDD](https://img.shields.io/badge/DDD-0F766E?style=flat-square)
+![QA](https://img.shields.io/badge/QA-16A34A?style=flat-square)
+![LGPD](https://img.shields.io/badge/LGPD-334155?style=flat-square)
+
+<details>
+<summary><strong>Metodologias, engenharia de software e qualidade</strong></summary>
+
+<br>
+
+- Scrum.
+- UML — Unified Modeling Language.
+- DDD — Domain-Driven Design.
+- Programação orientada a objetos.
+- Lógica de programação.
+- Estruturas de dados e algoritmos.
+- Análise e levantamento de requisitos.
+- Interpretação de regras de negócio.
+- Documentação técnica.
+- Quality Assurance.
+- Testes funcionais e de responsividade.
+- Conhecimentos acadêmicos em testes unitários e de integração.
+- Debugging.
+- Validação em ambientes de homologação e produção.
+- Fundamentos de segurança da informação e LGPD.
 
 </details>
 
@@ -166,77 +430,94 @@ Minha experiência reúne desenvolvimento de software, análise de processos de 
 
 ### Ypê | Inova Talentos
 
-**Projeto de Inteligência Artificial e Análise de Dados**
+**Bolsista de Inteligência Industrial — Manufatura**
 
-`Nov 2026 – Present` &nbsp; • &nbsp; `Amparo, SP`
+`Nov 2026 – Present` • `Amparo, SP`
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-0078D4?style=flat-square)
-![DAX](https://img.shields.io/badge/DAX-217346?style=flat-square)
 ![Power Query](https://img.shields.io/badge/Power_Query-008272?style=flat-square)
-![MES](https://img.shields.io/badge/MES-475569?style=flat-square)
-![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=flat-square)
+![DAX](https://img.shields.io/badge/DAX-217346?style=flat-square)
+![Industrial Intelligence](https://img.shields.io/badge/Industrial_Intelligence-164E63?style=flat-square)
 
-Atuação em projeto de inovação tecnológica voltado à análise de dados industriais, acompanhamento de indicadores de manufatura e aplicação de inteligência artificial aos processos de negócio.
+Atuação em projeto de inovação tecnológica na área de Inteligência
+Industrial, com foco no desenvolvimento de soluções de Business
+Intelligence para acompanhamento de informações de manufatura.
+
+O projeto busca facilitar o trabalho dos analistas industriais,
+reduzir a dependência de análises manuais em planilhas e melhorar
+a visualização de informações relacionadas à produção.
 
 <details>
-<summary><strong>Principais atividades e responsabilidades</strong></summary>
+<summary><strong>Business Intelligence & Data Analytics</strong></summary>
 
 <br>
 
-#### Análise de dados industriais
-
-- Análise de informações relacionadas à produção e à disponibilidade das linhas industriais.
-- Comparação entre horas planejadas e realizadas.
-- Identificação de divergências em registros operacionais.
-- Análise de períodos produtivos e paradas de linha.
-- Interpretação de regras de negócio relacionadas aos processos de manufatura.
-
-#### Business Intelligence
-
 - Desenvolvimento de dashboards utilizando Power BI.
-- Tratamento e transformação de dados com Power Query.
-- Construção de medidas utilizando DAX.
-- Organização de informações por período, unidade produtiva e linha de produção.
-- Desenvolvimento de visualizações para acompanhamento de indicadores operacionais.
-
-#### Sistemas industriais
-
-- Análise de dados provenientes de sistemas MES e ERP.
-- Interpretação de informações relacionadas ao planejamento e à execução da produção.
-- Levantamento de regras para validação de apontamentos industriais.
-- Apoio à análise de informações de manutenção e paradas programadas.
+- Construção de gráficos e indicadores operacionais.
+- Preparação de dados no Power Query.
+- Criação de relacionamentos entre tabelas.
+- Desenvolvimento assistido de medidas DAX.
+- Criação de colunas personalizadas.
+- Remoção de registros duplicados.
+- Transformação de datas e horários.
+- Otimização de consultas para reduzir o carregamento de dados.
+- Atualização de bases disponibilizadas pela infraestrutura corporativa.
 
 </details>
 
 <details>
-<summary><strong>Aplicação prática — Análise de horas produtivas</strong></summary>
+<summary><strong>Industrial Intelligence & Manufacturing</strong></summary>
+
+<br>
+
+- Análise de dados corporativos provenientes de sistemas industriais.
+- Consulta e validação de registros de produção.
+- Acompanhamento de ordens de produção.
+- Análise de apontamentos de paradas.
+- Comparação entre horas planejadas e realizadas.
+- Análise de capacidade produtiva.
+- Contato com indicadores de eficiência industrial e OEE.
+- Levantamento e estruturação de regras de negócio.
+- Identificação de divergências operacionais.
+
+</details>
+
+<details>
+<summary><strong>Projeto — Visualização e análise de indicadores industriais</strong></summary>
 
 <br>
 
 **Objetivo**
 
-Facilitar a identificação de diferenças entre o planejamento de produção e os registros de execução das linhas industriais.
+Desenvolver uma solução visual para facilitar a interpretação de
+informações operacionais anteriormente acompanhadas em planilhas.
 
-**Desenvolvimento**
+**Atuação**
 
-- Preparação dos dados disponíveis nas bases corporativas.
-- Organização das informações por linha e período.
-- Construção de medidas para comparação entre horas planejadas e realizadas.
-- Identificação visual das divergências em dashboards.
+- Organização das informações disponíveis nas bases corporativas.
+- Construção de relacionamentos entre tabelas.
+- Desenvolvimento de indicadores comparativos.
+- Estruturação de visualizações por período e linha de produção.
+- Identificação de diferenças entre planejamento e execução.
+- Apresentação de resultados preliminares aos gestores.
 
-**Exemplo ilustrativo**
+**Exemplo ilustrativo de análise**
 
 | Indicador | Resultado |
 |---|---:|
 | Horas planejadas | 16h |
 | Horas realizadas | 7h |
 | Diferença | 9h |
-| Execução do planejado | 43,75% |
+| Percentual de execução | 43,75% |
 
-A visualização permite identificar os períodos que precisam de investigação. A determinação da causa depende da análise dos registros operacionais e das regras de negócio.
+O objetivo da visualização é indicar quais períodos precisam
+de investigação e apoiar a análise das causas operacionais.
 
-*Exemplo com valores ilustrativos, sem exposição de dados corporativos.*
+**Status:** Em desenvolvimento.
+
+*Os valores apresentados são ilustrativos. Informações internas,
+bases de dados, regras corporativas e códigos proprietários são
+preservados.*
 
 </details>
 
@@ -244,80 +525,140 @@ A visualização permite identificar os períodos que precisam de investigação
 
 ### Betalabs | E-commerce Platform
 
-**Desenvolvimento Front-end e Sistemas Web**
+**Desenvolvimento Front-end & Sistemas Web**
 
-`Feb 2023 – Oct 2026` &nbsp; • &nbsp; `São Paulo, SP`
+`Feb 2023 – Oct 2026` • `São Paulo, SP`
 
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Blade](https://img.shields.io/badge/Blade-FF2D20?style=flat-square)
+![Zendesk](https://img.shields.io/badge/Zendesk-03363D?style=flat-square)
 
-Mais de três anos de experiência em desenvolvimento e manutenção de lojas virtuais em produção, atuando na construção de interfaces, personalização de sistemas e integração entre o ambiente administrativo e o front-end.
+Mais de três anos de experiência em desenvolvimento e personalização
+de lojas virtuais, utilizando a infraestrutura existente da plataforma
+Betalabs.
+
+Atuação em interfaces responsivas, conteúdos administráveis,
+funcionalidades de e-commerce, manutenção de sites em produção
+e atendimento direto aos clientes.
 
 <details>
-<summary><strong>Principais atividades e responsabilidades</strong></summary>
+<summary><strong>Front-end Development</strong></summary>
 
 <br>
 
-#### Desenvolvimento Front-end
-
-- Desenvolvimento de interfaces utilizando HTML5, CSS3, JavaScript, jQuery, Bootstrap e Blade/PHP.
-- Criação e manutenção de layouts responsivos para dispositivos móveis e desktop.
-- Personalização de páginas institucionais, vitrines, menus, rodapés e modais.
-- Implementação de componentes e funcionalidades dinâmicas.
-
-#### Sistemas e Backoffice
-
-- Configuração de Data Providers.
-- Criação de entidades, formulários e campos personalizados.
-- Integração entre conteúdos cadastrados no ambiente administrativo e o front-end.
-- Estruturação de páginas com conteúdo administrável pelo cliente.
-
-#### E-commerce
-
-- Desenvolvimento de páginas de produtos e vitrines.
-- Personalização de carrinhos e fluxos de checkout.
-- Implementação de interfaces para planos e clubes de assinatura.
-- Organização de informações relacionadas a produtos, preços e cadastros.
-
-#### Qualidade e manutenção
-
-- Investigação e correção de erros em ambientes de produção.
-- Testes de responsividade e compatibilidade visual.
-- Validação de funcionalidades e experiência do usuário.
-- Documentação e acompanhamento das alterações realizadas.
-
-#### Atendimento e requisitos
-
-- Atendimento técnico utilizando Zendesk.
-- Participação em reuniões com clientes.
-- Levantamento de requisitos funcionais.
-- Análise de referências visuais e regras de negócio.
-- Comunicação entre necessidades comerciais e implementação técnica.
+- Personalização de layouts e estruturas existentes.
+- Desenvolvimento de interfaces utilizando HTML5 e CSS3.
+- Implementação de funcionalidades com JavaScript e jQuery.
+- Adaptação de templates Blade e PHP.
+- Estilização de vitrines e páginas de produto.
+- Implementação de interfaces responsivas.
+- Correção de problemas de exibição e comportamento.
+- Desenvolvimento assistido por ferramentas de IA.
 
 </details>
 
 <details>
-<summary><strong>Aplicação prática — Gerenciamento de conteúdo dinâmico</strong></summary>
+<summary><strong>Backoffice & Dynamic Content</strong></summary>
 
 <br>
 
+- Criação e configuração de entidades.
+- Cadastro de campos personalizados.
+- Configuração de formulários administrativos.
+- Associação de Data Providers aos registros da plataforma.
+- Exibição dinâmica de conteúdos através de templates Blade.
+- Criação de banners administráveis.
+- Desenvolvimento de filtros baseados em entidades.
+- Configuração de produtos, categorias, preços e assinaturas.
+- Importação e exportação de informações em CSV e Excel.
+
+</details>
+
+<details>
+<summary><strong>E-commerce & Subscription Systems</strong></summary>
+
+<br>
+
+- Personalização de clubes de assinatura.
+- Implementação visual de planos recorrentes.
+- Configuração da exibição de informações dos planos.
+- Personalização da área do assinante.
+- Exibição condicional de assinaturas ativas.
+- Estilização do carrinho de compras.
+- Personalização visual do checkout.
+- Correção de filtros de produtos.
+- Implementação de botões flutuantes de contato via WhatsApp.
+
+</details>
+
+<details>
+<summary><strong>Quality Assurance & Technical Support</strong></summary>
+
+<br>
+
+- Atendimento de chamados utilizando Zendesk.
+- Comunicação interna através do Slack.
+- Participação em reuniões com clientes.
+- Levantamento de requisitos e alinhamento de funcionalidades.
+- Análise e priorização de demandas.
+- Atendimento de solicitações emergenciais.
+- Investigação e correção de erros.
+- Testes visuais, funcionais e de responsividade.
+- Validação das alterações em homologação.
+- Publicação de alterações pela plataforma após alinhamento com o cliente.
+- Colaboração e compartilhamento de conhecimentos com outros desenvolvedores.
+
+</details>
+
+<details>
+<summary><strong>Projeto profissional — Estúdio Colorata</strong></summary>
+
+<br>
+
+Participação no desenvolvimento e personalização do front-end
+da loja virtual Estúdio Colorata, utilizando a estrutura existente
+da plataforma Betalabs.
+
+**Minha contribuição**
+
+- Personalização da apresentação visual.
+- Adaptação de componentes da interface.
+- Implementação de funcionalidades específicas.
+- Ajustes visuais e manutenção do front-end.
+
+O projeto foi desenvolvido sobre uma infraestrutura de e-commerce
+preexistente. Minha atuação concentrou-se na camada visual e nas
+funcionalidades relacionadas à interface.
+
+[Conhecer o Estúdio Colorata ↗](https://www.estudiocolorata.com.br/)
+
+</details>
+
+<details>
+<summary><strong>Projeto profissional — Clubes de assinatura</strong></summary>
+
+<br>
+
+Um dos principais desafios técnicos da minha experiência na
+Betalabs foi a personalização de páginas de clubes de assinatura.
+
 **Desafio**
 
-Permitir que clientes realizassem alterações recorrentes em páginas e vitrines sem depender de mudanças manuais no código.
+Apresentar diferentes planos e informações de assinatura conforme
+as configurações de cada cliente e as funcionalidades disponíveis
+na plataforma.
 
-**Solução**
+**Atuação**
 
-Estruturação de campos personalizados, entidades e Data Providers associados ao ambiente administrativo da plataforma.
-
-Os dados cadastrados eram recuperados e apresentados no front-end utilizando Blade/PHP, HTML, CSS e JavaScript.
-
-**Resultado**
-
-O cliente passou a ter autonomia para atualizar os conteúdos configurados diretamente pelo painel administrativo.
+- Estruturação visual das páginas.
+- Organização das informações dos planos.
+- Personalização de componentes.
+- Utilização de condições em templates Blade.
+- Exibição de informações relacionadas às assinaturas ativas.
+- Validação das funcionalidades com o cliente.
 
 </details>
 
@@ -325,156 +666,292 @@ O cliente passou a ter autonomia para atualizar os conteúdos configurados diret
 
 ## Projects
 
-### 01. Task Manager
+### 01. AutoHelp | Porto Seguro
 
-**Aplicativo de gerenciamento de tarefas**
+**Assistência veicular e mobilidade**
 
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Mobile](https://img.shields.io/badge/Mobile_Design-2563EB?style=flat-square)
+![Documentation](https://img.shields.io/badge/Documentation-475569?style=flat-square)
+![AI](https://img.shields.io/badge/AI_Concept-7C3AED?style=flat-square)
 
-Projeto acadêmico de desenvolvimento de uma aplicação mobile para organização e gerenciamento de tarefas.
+Projeto acadêmico desenvolvido na FIAP em resposta a um desafio
+da Porto Seguro relacionado à seleção de guinchos para operações
+de assistência veicular.
 
 <details>
-<summary><strong>Arquitetura e desenvolvimento</strong></summary>
+<summary><strong>Desafio, proposta e contribuição individual</strong></summary>
 
 <br>
 
-A aplicação foi desenvolvida com separação entre a interface mobile, o servidor e a camada de persistência dos dados.
+**Problema**
 
-| Camada | Tecnologia | Responsabilidade |
-|---|---|---|
-| Front-end | React Native e TypeScript | Interface e interação com o usuário |
-| Back-end | Node.js | Processamento das solicitações |
-| Database | SQLite | Armazenamento dos registros |
+Durante uma operação de assistência veicular, a seleção inadequada
+do equipamento de resgate pode exigir o envio de outro guincho
+e aumentar o tempo de atendimento.
+
+**Proposta**
+
+Estruturar uma solução que utilizasse informações do veículo e
+a análise de imagens para auxiliar na identificação do tipo de
+guincho adequado para cada situação.
+
+**Minha participação**
+
+- Estruturação visual da aplicação.
+- Criação de telas mobile utilizando Figma.
+- Documentação do projeto.
+- Planejamento da experiência de utilização.
+- Organização das informações necessárias ao atendimento.
+- Participação na concepção da solução.
 
 **Conhecimentos aplicados**
 
-- Desenvolvimento de interfaces móveis.
-- Comunicação entre front-end e back-end.
-- Persistência de dados.
-- Organização de responsabilidades entre as camadas da aplicação.
-- Versionamento de código.
+- Levantamento de requisitos.
+- Análise de problemas de negócio.
+- Design de interfaces.
+- Documentação de sistemas.
+- Conceitos de reconhecimento de imagens.
 
 </details>
-
-[Ver aplicativo ↗](https://github.com/Dieguinho66/cp3-listatarefas) &nbsp; • &nbsp; [Ver back-end ↗](https://github.com/Dieguinho66/cp3-backend)
 
 ---
 
 ### 02. Stellantis & Plusoft
 
-**Projeto acadêmico de atendimento automatizado**
+**Atendimento automatizado no setor automotivo**
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![IBM](https://img.shields.io/badge/IBM-052FAD?style=flat-square)
 ![Chatbot](https://img.shields.io/badge/Chatbot-7C3AED?style=flat-square)
-![NoSQL](https://img.shields.io/badge/NoSQL-00897B?style=flat-square)
+![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat-square)
 
-Participação em desafio acadêmico proposto pela Plusoft para a Stellantis Brasil, com foco no desenvolvimento de uma solução de atendimento automatizado.
+Participação em desafio acadêmico proposto pela Plusoft para
+a Stellantis Brasil, envolvendo uma solução de atendimento
+automatizado para clientes do setor automotivo.
 
 <details>
-<summary><strong>Objetivo e tecnologias aplicadas</strong></summary>
+<summary><strong>Objetivo, desenvolvimento e contribuição individual</strong></summary>
 
 <br>
 
 **Objetivo**
 
-Desenvolver uma proposta de atendimento capaz de auxiliar clientes na resolução de dúvidas e disponibilizar suporte durante 24 horas por dia.
+Desenvolver uma proposta de atendimento automatizado para auxiliar
+clientes de marcas do grupo Stellantis, incluindo Fiat, Jeep e Peugeot.
 
-**Desenvolvimento**
+**Solução desenvolvida pela equipe**
 
-- Participação na construção da solução de chatbot.
-- Utilização do MongoDB para armazenamento de informações.
-- Organização dos dados relacionados ao atendimento.
-- Análise das necessidades dos usuários.
-- Aplicação de conceitos de bancos de dados não relacionais.
+- Estruturação de um chatbot utilizando tecnologia IBM.
+- Organização de fluxos de conversação.
+- Utilização do Telegram como canal de interação.
+- Armazenamento e consulta de informações utilizando MongoDB.
+- Organização das atividades por meio do Trello.
 
-**Conhecimentos aplicados**
+**Minha participação**
 
-- MongoDB e NoSQL.
-- Modelagem de dados.
-- Chatbots e automação.
-- Análise de requisitos.
-- Trabalho em equipe.
+- Estruturação e acompanhamento dos dados.
+- Consulta de informações relacionadas a usuários e acessos.
+- Apoio à organização dos fluxos de conversação.
+- Participação na construção visual da solução.
+- Colaboração em atividades de front-end e documentação.
 
 </details>
 
 ---
 
-### 03. Oracle Database
+### 03. Task Manager
 
-**Procedimentos e geração de relatórios**
+**Aplicação mobile de gerenciamento de tarefas**
+
+<img src="https://skillicons.dev/icons?i=react,ts,nodejs,sqlite&theme=dark" width="175" alt="Task Manager">
+
+Projeto acadêmico de gerenciamento de tarefas com separação
+entre a interface mobile, o servidor e a persistência dos dados.
+
+<details>
+<summary><strong>Arquitetura da aplicação</strong></summary>
+
+<br>
+
+| Camada | Tecnologia | Responsabilidade |
+|---|---|---|
+| Front-end | React Native e TypeScript | Interface do usuário |
+| Back-end | Node.js | Processamento das solicitações |
+| Database | SQLite | Armazenamento dos registros |
+
+**Conhecimentos trabalhados**
+
+- Desenvolvimento de aplicações móveis.
+- Estruturação de interfaces.
+- Comunicação entre aplicação e servidor.
+- Persistência de dados.
+- Organização de responsabilidades entre as camadas do sistema.
+
+</details>
+
+[Aplicativo ↗](https://github.com/Dieguinho66/cp3-listatarefas) •
+[Back-end ↗](https://github.com/Dieguinho66/cp3-backend)
+
+---
+
+### 04. Oracle Database
+
+**Procedimentos armazenados e geração de relatórios**
 
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square)
 ![SQL](https://img.shields.io/badge/SQL-0078D4?style=flat-square)
 ![PLSQL](https://img.shields.io/badge/PL%2FSQL-C74634?style=flat-square)
 
-Projeto acadêmico voltado ao desenvolvimento de consultas e procedimentos armazenados em bancos de dados Oracle.
+Projeto acadêmico voltado à manipulação de dados relacionais
+e à construção de relatórios utilizando Oracle Database.
 
 <details>
 <summary><strong>Desenvolvimento e conhecimentos aplicados</strong></summary>
 
 <br>
 
-Desenvolvimento de procedimentos utilizando PL/SQL para consultar, processar e apresentar informações armazenadas em bancos relacionais.
+Desenvolvimento de procedimentos em PL/SQL para consulta,
+processamento e apresentação de registros armazenados no banco.
 
-Entre as atividades realizadas está a criação do procedimento `sp_print_report`, responsável pela consulta e apresentação de informações em formato de relatório.
+Entre as atividades realizadas está a criação do procedimento
+`sp_print_report`, responsável por reunir consultas e apresentar
+os resultados em formato de relatório.
 
 **Conhecimentos aplicados**
 
 - Consultas SQL.
-- Bancos de dados relacionais.
+- PL/SQL.
 - Stored Procedures.
-- Programação em PL/SQL.
 - Manipulação de registros.
+- Relacionamento entre tabelas.
 - Geração de relatórios.
+- Oracle SQL Developer.
 
 </details>
 
 ---
 
-### 04. Closet Match
+### 05. Closet Match
 
 **Trabalho de conclusão de curso — FIAP School**
 
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Mobile](https://img.shields.io/badge/Mobile_Development-2563EB?style=flat-square)
 ![Sustainability](https://img.shields.io/badge/Sustainability-15803D?style=flat-square)
 
-Aplicativo desenvolvido como trabalho de conclusão do ensino médio técnico, com o objetivo de conectar famílias interessadas na troca de roupas infantis.
+Projeto desenvolvido para facilitar a troca de roupas infantis
+entre famílias e incentivar a reutilização de peças.
 
 <details>
-<summary><strong>Proposta e funcionalidades</strong></summary>
+<summary><strong>Proposta, funcionalidades e participação</strong></summary>
 
 <br>
 
 **Objetivo**
 
-Facilitar a reutilização de roupas infantis por meio de uma plataforma destinada a pais e responsáveis por crianças de até cinco anos.
+Conectar pais e responsáveis por crianças de até cinco anos
+interessados na troca de roupas infantis.
 
-**Funcionalidades**
+**Funcionalidades propostas**
 
-- Exibição de roupas em um feed personalizado.
-- Definição de preferências de tamanho e gênero.
+- Cadastro e acesso de usuários.
+- Apresentação de peças em um feed personalizado.
+- Preferências de tamanho e gênero.
 - Busca por tipos e modelos de roupas.
-- Conexão entre famílias interessadas nas trocas.
-- Desenvolvimento complementar de um jogo da memória utilizando JavaScript.
+- Organização de um catálogo de peças.
+- Desenvolvimento complementar de um jogo da memória em JavaScript.
 
-**Conhecimentos aplicados**
+**Minha participação**
 
-- Desenvolvimento de sistemas.
-- Levantamento de requisitos.
-- Experiência do usuário.
-- Lógica de programação.
-- Trabalho em equipe.
-- Sustentabilidade.
+- Estruturação visual da aplicação.
+- Construção de telas utilizando Figma.
+- Organização das informações do banco de dados.
+- Apoio ao desenvolvimento front-end.
+- Estruturação das telas de acesso e catálogo.
 
 </details>
 
+---
+
+### 06. React CRUD Application
+
+**Gerenciamento de registros**
+
+<img src="https://skillicons.dev/icons?i=react,js,html,css&theme=dark" width="175" alt="React CRUD">
+
+Desenvolvimento acadêmico de uma aplicação em React para
+gerenciamento de registros e manipulação de dados.
+
+<details>
+<summary><strong>Funcionalidades e conhecimentos aplicados</strong></summary>
+
+<br>
+
+| Operação | Funcionalidade |
+|---|---|
+| Create | Cadastro de registros |
+| Read | Consulta e visualização |
+| Update | Atualização de informações |
+| Delete | Exclusão de registros |
+
+- Componentização de interfaces.
+- Manipulação de dados.
+- Criação de formulários.
+- Interação com o usuário.
+- Lógica de programação.
+
+</details>
+
+---
+
+<details>
+<summary><strong>Additional Academic Projects</strong></summary>
+
+<br>
+
+### Android Calculator
+
+Projeto acadêmico de uma calculadora para dispositivos Android
+com utilização de API.
+
+- Lógica de programação.
+- Desenvolvimento de interfaces.
+- Manipulação de informações.
+- Fundamentos de integração entre aplicações.
+
+### Camping Map
+
+Projeto acadêmico voltado à apresentação de informações sobre
+campings em uma interface de mapa.
+
+### Arduino & IoT
+
+Atividade acadêmica de introdução à computação física utilizando
+uma placa Arduino.
+
+- Fundamentos de eletrônica e programação.
+- Conceitos de Internet das Coisas.
+- Interação entre software e hardware.
+
+### Game Development
+
+Desenvolvimento de exercícios e projetos acadêmicos envolvendo
+jogos em ambientes 2D e 3D.
+
+- Unity.
+- Construct.
+- Lógica de programação.
+- Interação entre objetos.
+- Fundamentos de desenvolvimento de jogos.
+
+</details>
+
+<br>
+
 <p align="center">
   <a href="https://github.com/Dieguinho66?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Todos os repositórios">
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories">
   </a>
 </p>
 
@@ -486,16 +963,18 @@ Facilitar a reutilização de roupas infantis por meio de uma plataforma destina
 
 **Tecnólogo em Análise e Desenvolvimento de Sistemas**
 
-`2023 – 2024` &nbsp; • &nbsp; `Concluído`
+`2023 – 2024` • `Concluído`
 
-Formação superior em desenvolvimento de software, bancos de dados, análise de sistemas, arquitetura de aplicações e inteligência artificial.
+Formação superior em desenvolvimento de software, análise de
+sistemas, bancos de dados, engenharia de software e fundamentos
+de inteligência artificial.
 
 <details>
 <summary><strong>Principais disciplinas e áreas de conhecimento</strong></summary>
 
 <br>
 
-| Área | Disciplinas e conhecimentos |
+| Área | Conteúdos |
 |---|---|
 | Inteligência Artificial | AI & Chatbot, IA Generativa |
 | Programação | Python, Java, C# e .NET |
@@ -516,9 +995,10 @@ Formação superior em desenvolvimento de software, bancos de dados, análise de
 
 **Ensino Médio Técnico em Informática**
 
-`2020 – 2022` &nbsp; • &nbsp; `Concluído`
+`2020 – 2022` • `Concluído`
 
-Formação técnica com desenvolvimento de projetos de tecnologia, programação, desenvolvimento web e análise de sistemas.
+Formação técnica com desenvolvimento de projetos de programação,
+sistemas web, banco de dados e fundamentos de tecnologia.
 
 <details>
 <summary><strong>Atividades e projetos</strong></summary>
@@ -527,9 +1007,11 @@ Formação técnica com desenvolvimento de projetos de tecnologia, programação
 
 - Fundamentos de programação.
 - Desenvolvimento de sistemas.
-- Introdução à informática.
 - Web Design.
-- Desenvolvimento de projetos em equipe.
+- Banco de dados.
+- Fundamentos de redes e segurança da informação.
+- Computação gráfica.
+- Desenvolvimento de jogos.
 - Representante de sala.
 - Trabalho de conclusão de curso — Closet Match.
 
@@ -542,8 +1024,7 @@ Formação técnica com desenvolvimento de projetos de tecnologia, programação
 ### Artificial Intelligence
 
 ![AI](https://img.shields.io/badge/Artificial_Intelligence-7C3AED?style=flat-square)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-0F766E?style=flat-square)
-![Generative AI](https://img.shields.io/badge/Generative_AI-2563EB?style=flat-square)
+![Generative AI](https://img.shields.io/badge/Generative_AI-0F766E?style=flat-square)
 
 | Certificado | Instituição | Ano |
 |---|---|---|
@@ -551,17 +1032,27 @@ Formação técnica com desenvolvimento de projetos de tecnologia, programação
 | Prompting Responsável: Maximizar a IA no seu negócio — 8h | Santander Open Academy | 2026 |
 
 <details>
+<summary><strong>FIAP — Qualificações Profissionais</strong></summary>
+
+<br>
+
+- Qualificação Profissional em Análise de Sistemas e Prototipação Web.
+- Qualificação Profissional em Desenvolvimento de Aplicações Móveis.
+- Qualificação Profissional em Estratégia e Inovação Tecnológica com Aplicações em IA e IoT.
+
+</details>
+
+<details>
 <summary><strong>Desenvolvimento de software e qualidade</strong></summary>
 
 <br>
 
-| Certificado | Instituição | Ano |
-|---|---|---|
-| Qualificação Profissional em Desenvolvimento de Aplicações Móveis | FIAP | 2024 |
-| Compliance e Quality Assurance | FIAP | — |
-| React Native: criando um app | Alura | 2023 |
-| HTML e CSS: praticando HTML/CSS | Alura | 2023 |
-| Formação A partir do zero: HTML e CSS para projetos web | Alura | 2023 |
+| Certificado | Instituição |
+|---|---|
+| Compliance e Quality Assurance | FIAP |
+| React Native: criando um app | Alura |
+| HTML e CSS: praticando HTML/CSS | Alura |
+| Formação A partir do zero: HTML e CSS para projetos web | Alura |
 
 </details>
 
@@ -570,22 +1061,20 @@ Formação técnica com desenvolvimento de projetos de tecnologia, programação
 
 <br>
 
-| Certificado | Instituição | Ano |
-|---|---|---|
-| Comunicação e Semiótica | FIAP | — |
-| Formação Social e Sustentabilidade | FIAP | 2023 |
-| Comunicação corporativa: usando PowerPoint de forma efetiva | Alura | 2023 |
-| Formação Autoliderança | Alura | 2023 |
-| Treinamento e desenvolvimento: atue com técnicas e diretrizes | Alura | 2023 |
+| Certificado | Instituição |
+|---|---|
+| Comunicação e Semiótica | FIAP |
+| Formação Social e Sustentabilidade | FIAP |
+| Comunicação corporativa: usando PowerPoint de forma efetiva | Alura |
+| Formação Autoliderança | Alura |
+| Treinamento e desenvolvimento: atue com técnicas e diretrizes | Alura |
 
 </details>
 
 <details>
-<summary><strong>Cursos complementares — Hashtag Treinamentos</strong></summary>
+<summary><strong>Hashtag Treinamentos — Cursos complementares concluídos</strong></summary>
 
 <br>
-
-Cursos concluídos nas áreas de gestão, comportamento e desenvolvimento profissional.
 
 | Curso | Status |
 |---|---|
@@ -605,7 +1094,7 @@ Cursos concluídos nas áreas de gestão, comportamento e desenvolvimento profis
 
 <br>
 
-| Curso / Evento | Instituição | Ano |
+| Curso ou evento | Instituição | Ano |
 |---|---|---|
 | Maratona CiberEducação — 27h | Cisco | 2025 |
 | Talent Summit | FIAP | 2024 |
@@ -614,50 +1103,65 @@ Cursos concluídos nas áreas de gestão, comportamento e desenvolvimento profis
 
 <br>
 
-[![Certificates](https://img.shields.io/badge/View_All_Certificates-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/diegomecco/details/certifications/)
+[![Certificates](https://img.shields.io/badge/View_Credentials-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/diegomecco/details/certifications/)
 
 ---
 
 ## Soft Skills
 
-![Analytical Thinking](https://img.shields.io/badge/Analytical_Thinking-164E63?style=flat-square)
+![Communication](https://img.shields.io/badge/Communication-164E63?style=flat-square)
 ![Problem Solving](https://img.shields.io/badge/Problem_Solving-0F766E?style=flat-square)
-![Communication](https://img.shields.io/badge/Communication-1D4ED8?style=flat-square)
-![Teamwork](https://img.shields.io/badge/Teamwork-6D28D9?style=flat-square)
+![Teamwork](https://img.shields.io/badge/Teamwork-1D4ED8?style=flat-square)
+![Leadership](https://img.shields.io/badge/Leadership-6D28D9?style=flat-square)
 ![Adaptability](https://img.shields.io/badge/Adaptability-475569?style=flat-square)
 
 <details>
-<summary><strong>Competências comportamentais e atuação profissional</strong></summary>
+<summary><strong>Comunicação e relacionamento profissional</strong></summary>
 
 <br>
 
-#### Pensamento analítico
+- Comunicação com clientes e equipes técnicas.
+- Levantamento e alinhamento de requisitos.
+- Participação em reuniões.
+- Atendimento ao cliente.
+- Negociação e alinhamento de expectativas.
+- Apresentação de resultados aos gestores.
+- Comunicação de problemas e propostas de solução.
+- Recebimento e fornecimento de feedback.
 
-Análise de informações, identificação de divergências e interpretação de indicadores para compreender problemas operacionais.
+</details>
 
-#### Resolução de problemas
+<details>
+<summary><strong>Pensamento analítico e resolução de problemas</strong></summary>
 
-Experiência na investigação de falhas em ambientes de produção, análise de requisitos e implementação de correções em sistemas web.
+<br>
 
-#### Comunicação
+- Interpretação de regras de negócio.
+- Investigação e correção de problemas.
+- Identificação de inconsistências.
+- Pensamento crítico.
+- Atenção aos detalhes.
+- Criatividade na construção de soluções.
+- Adaptação a diferentes contextos tecnológicos.
 
-Contato direto com clientes, participação em reuniões técnicas e tradução de necessidades de negócio em funcionalidades.
+</details>
 
-#### Trabalho em equipe
+<details>
+<summary><strong>Organização, colaboração e liderança</strong></summary>
 
-Participação em projetos acadêmicos e profissionais que exigem colaboração, alinhamento de responsabilidades e compartilhamento de conhecimento.
+<br>
 
-#### Organização e gestão do tempo
-
-Organização de demandas, acompanhamento de atividades e definição de prioridades conforme necessidades e prazos.
-
-#### Adaptabilidade
-
-Experiência em diferentes contextos tecnológicos, desde o desenvolvimento de plataformas de e-commerce até a análise de dados industriais.
-
-#### Atenção aos detalhes
-
-Validação de interfaces, testes de funcionalidades, análise de dados e identificação de inconsistências antes das entregas.
+- Trabalho em equipe.
+- Autoliderança.
+- Inteligência emocional.
+- Gestão do tempo.
+- Organização e priorização de demandas.
+- Proatividade e autonomia.
+- Compartilhamento de conhecimentos.
+- Gestão de conflitos.
+- Delegação de tarefas.
+- Aprendizado autodidata.
+- Trabalho sob pressão.
 
 </details>
 
@@ -667,8 +1171,9 @@ Validação de interfaces, testes de funcionalidades, análise de dados e identi
 
 | Idioma | Proficiência |
 |---|---|
-| Português | Nativo |
-| Inglês | Intermediário |
+| 🇧🇷 Português | Nativo |
+| 🇺🇸 Inglês | Intermediário — compreensão escrita em desenvolvimento |
+| 🇪🇸 Espanhol | Intermediário |
 
 ---
 
@@ -687,5 +1192,5 @@ Validação de interfaces, testes de funcionalidades, análise de dados e identi
 </p>
 
 <p align="center">
-  <sub>Diego Mecco de Sousa · São Paulo, Brasil</sub>
+  <sub>Diego Mecco de Sousa &nbsp; • &nbsp; São Paulo, Brasil</sub>
 </p>
